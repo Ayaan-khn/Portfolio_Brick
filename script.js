@@ -1,26 +1,48 @@
-function scrollToElement(elementSelector, instance = 0) {
-    // Select all elements that match the given selector
-    const elements = document.querySelectorAll(elementSelector);
-    // Check if there are elements matching the selector and if the requested instance exists
-    if (elements.length > instance) {
-        // Scroll to the specified instance of the element
-        elements[instance].scrollIntoView({ behavior: 'smooth' });
-    }
+const themeToggle = document.querySelector(".theme-toggle");
+const themeIcon = document.querySelector(".theme-icon");
+const themeLabel = document.querySelector(".theme-label");
+const navToggle = document.querySelector(".nav-toggle");
+const navPanel = document.querySelector(".nav-panel");
+const navLinks = document.querySelectorAll(".nav-panel a");
+const currentYear = document.getElementById("year");
+
+const savedTheme = localStorage.getItem("portfolio-theme");
+const initialTheme = savedTheme || "dark";
+
+document.body.dataset.theme = initialTheme;
+updateThemeButton(initialTheme);
+
+themeToggle?.addEventListener("click", () => {
+    const nextTheme = document.body.dataset.theme === "dark" ? "light" : "dark";
+    document.body.dataset.theme = nextTheme;
+    localStorage.setItem("portfolio-theme", nextTheme);
+    updateThemeButton(nextTheme);
+});
+
+navToggle?.addEventListener("click", () => {
+    const isOpen = navPanel.classList.toggle("is-open");
+    navToggle.setAttribute("aria-expanded", String(isOpen));
+});
+
+navLinks.forEach((link) => {
+    link.addEventListener("click", () => {
+        navPanel.classList.remove("is-open");
+        navToggle?.setAttribute("aria-expanded", "false");
+    });
+});
+
+if (currentYear) {
+    currentYear.textContent = new Date().getFullYear();
 }
 
-const link1 = document.getElementById("link1");
-const link2 = document.getElementById("link2");
-const link3 = document.getElementById("link3");
+function updateThemeButton(theme) {
+    const isDark = theme === "dark";
 
-link1.addEventListener('click', () => {
-    scrollToElement('.header');
-});
+    if (themeIcon) {
+        themeIcon.className = isDark ? "ri-sun-line theme-icon" : "ri-moon-line theme-icon";
+    }
 
-link2.addEventListener('click', () => {
-    // Scroll to the second element with "header" class
-    scrollToElement('.header', 1);
-});
-
-link3.addEventListener('click', () => {
-    scrollToElement('.column');
-});
+    if (themeLabel) {
+        themeLabel.textContent = isDark ? "Light Mode" : "Dark Mode";
+    }
+}
