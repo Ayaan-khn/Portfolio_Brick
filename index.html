@@ -5,12 +5,12 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta
         name="description"
-        content="Ayaan Khan is an entry-level data analyst building practical Python, Pandas, NumPy, and SQL projects."
+        content="Ayaan Khan is an aspiring data analyst and data-focused builder creating practical dashboards, visual tools, and portfolio projects with Python, SQL, Flutter, and JavaScript."
     >
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
-        href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;700&display=swap"
+        href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=DM+Serif+Display:ital@0;1&display=swap"
         rel="stylesheet"
     >
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.2.0/remixicon.min.css">
@@ -18,12 +18,18 @@
     <title>Ayaan Khan | Data Analyst Portfolio</title>
 </head>
 <body>
+    <div class="page-glow page-glow-one" aria-hidden="true"></div>
+    <div class="page-glow page-glow-two" aria-hidden="true"></div>
+
     <div class="site-shell">
         <header class="hero" id="home">
             <nav class="nav">
-                <a class="brand" href="#home">
+                <a class="brand" href="#home" aria-label="Ayaan Khan portfolio home">
                     <span class="brand-mark">AK</span>
-                    <span class="brand-text">Ayaan Khan</span>
+                    <span class="brand-copy">
+                        <strong>Ayaan Khan</strong>
+                        <span>Portfolio</span>
+                    </span>
                 </a>
 
                 <button
@@ -39,8 +45,8 @@
 
                 <div class="nav-panel" id="nav-links">
                     <a href="#about">About</a>
-                    <a href="#skills">Skills</a>
                     <a href="#projects">Projects</a>
+                    <a href="#strengths">Strengths</a>
                     <a href="#contact">Contact</a>
                     <button class="theme-toggle" type="button" aria-label="Switch color theme">
                         <i class="ri-moon-line theme-icon"></i>
@@ -50,251 +56,241 @@
             </nav>
 
             <div class="hero-grid">
-                <div class="hero-copy">
-                    <p class="eyebrow">Data Analyst Portfolio</p>
-                    <div class="hero-kicker">
-                        <span class="kicker-pill">Python</span>
-                        <span class="kicker-pill">SQL</span>
-                        <span class="kicker-pill">Pandas</span>
+                <section class="hero-copy reveal">
+                    <p class="eyebrow">Recruiter-Ready Portfolio</p>
+                    <div class="hero-pills">
+                        <span>Python</span>
+                        <span>SQL</span>
+                        <span>Pandas</span>
+                        <span>Flutter</span>
                     </div>
-                    <h1>
-                        Aspiring data analyst building clean workflows, practical projects, and professional problem-solving systems.
-                    </h1>
+                    <h1>Aspiring data analyst with a builder mindset and a portfolio designed to show real momentum.</h1>
                     <p class="hero-text">
-                        I am Ayaan Khan from Jhansi, Uttar Pradesh, focused on Python,
-                        Pandas, SQL, and hands-on project building. I am growing through
-                        real projects, open-source exploration, and consistent problem-solving
-                        practice designed to make me selection-round ready.
+                        I build practical data and product-focused projects that turn raw information into cleaner
+                        interfaces, clearer visuals, and more useful outputs. My strongest fit is in data analyst,
+                        data operations, and analyst-intern roles where curiosity, structured thinking, and execution matter.
                     </p>
 
                     <div class="hero-actions">
-                        <a class="btn btn-primary" href="#projects">Explore Projects</a>
-                        <a class="btn btn-secondary" href="AYAAN-KHAN-RESUME.pdf" target="_blank">View Resume</a>
+                        <a class="btn btn-primary" href="#projects">See My Work</a>
+                        <a class="btn btn-secondary" href="AYAAN-KHAN-RESUME.pdf" target="_blank" rel="noreferrer">Open Resume</a>
                     </div>
 
-                    <ul class="hero-stats" aria-label="Portfolio highlights">
-                        <li>
-                            <strong>4</strong>
-                            <span>Featured case studies</span>
-                        </li>
-                        <li>
-                            <strong>Data</strong>
-                            <span>Cleaning and reporting</span>
-                        </li>
-                        <li>
-                            <strong>Ready</strong>
-                            <span>For internships and roles</span>
-                        </li>
-                    </ul>
-
-                    <div class="hero-note">
-                        <span class="note-label">Unique Edge</span>
-                        <p>
-                            I combine strong learning momentum, practical project building,
-                            and a presentation style designed to stand out on resumes,
-                            LinkedIn, and recruiter shortlists.
-                        </p>
+                    <div class="signal-strip" aria-label="Quick profile summary">
+                        <article>
+                            <strong>4+</strong>
+                            <span>Portfolio projects across data and product interfaces</span>
+                        </article>
+                        <article>
+                            <strong>Best Fit</strong>
+                            <span>Data Analyst Intern, Junior Data Analyst, Data Operations</span>
+                        </article>
+                        <article>
+                            <strong>Edge</strong>
+                            <span>Combines data logic with app-building and UI presentation</span>
+                        </article>
                     </div>
-                </div>
+                </section>
 
-                <div class="hero-card">
-                    <div class="hero-card-top">
-                        <span class="status-dot"></span>
-                        <p>Open to internships and analyst roles</p>
-                    </div>
-                    <img src="images/header.png" alt="Portrait illustration for Ayaan Khan">
-                    <div class="hero-card-bottom">
-                        <div>
-                            <p class="label">Current Focus</p>
-                            <h2>Python, SQL, portfolio projects, and improving step by step every day</h2>
+                <aside class="hero-side reveal">
+                    <article class="profile-card">
+                        <div class="profile-status">
+                            <span class="status-dot"></span>
+                            <p>Open to internships and entry-level roles</p>
                         </div>
-                        <a class="inline-link" href="https://www.linkedin.com/in/ayaan-khan-522985264" target="_blank" rel="noreferrer">
-                            View LinkedIn
+
+                        <img src="images/header.png" alt="Portrait of Ayaan Khan" class="profile-image">
+
+                        <div class="profile-copy">
+                            <p class="mini-label">Positioning</p>
+                            <h2>Data-focused builder with a growing record of shipping visual and functional projects.</h2>
+                        </div>
+
+                        <div class="profile-points">
+                            <div>
+                                <span>Location</span>
+                                <strong>Jhansi, Uttar Pradesh</strong>
+                            </div>
+                            <div>
+                                <span>Focus</span>
+                                <strong>Analysis, visualization, structured problem solving</strong>
+                            </div>
+                            <div>
+                                <span>Tools</span>
+                                <strong>Python, Pandas, NumPy, SQL, Flutter, JavaScript</strong>
+                            </div>
+                        </div>
+
+                        <a
+                            class="inline-link"
+                            href="https://www.linkedin.com/in/ayaan-khan-522985264"
+                            target="_blank"
+                            rel="noreferrer"
+                        >
+                            Visit LinkedIn
                             <i class="ri-arrow-right-up-line"></i>
                         </a>
-                    </div>
+                    </article>
 
-                    <div class="signal-card">
-                        <p class="signal-label">Career Snapshot</p>
-                        <div class="signal-row">
-                            <span>Strength</span>
-                            <strong>Analytical logic</strong>
-                        </div>
-                        <div class="signal-row">
-                            <span>Location</span>
-                            <strong>Jhansi, Uttar Pradesh</strong>
-                        </div>
-                        <div class="signal-row">
-                            <span>Goal</span>
-                            <strong>Break into analyst roles</strong>
-                        </div>
-                    </div>
-                </div>
+                    <article class="snapshot-card reveal">
+                        <p class="mini-label">Why This Portfolio Works</p>
+                        <p>
+                            Instead of claiming everything, this portfolio focuses on believable strengths:
+                            data thinking, clear execution, and visible growth through shipped projects.
+                        </p>
+                    </article>
+                </aside>
             </div>
         </header>
 
         <main>
-            <section class="section about" id="about">
+            <section class="section intro reveal" id="about">
                 <div class="section-heading">
-                    <p class="section-tag">About Me</p>
-                    <h2>Professional, focused, and built for strong first impressions.</h2>
+                    <p class="section-tag">About</p>
+                    <h2>A profile built around practical skill, not inflated claims.</h2>
                 </div>
 
-                <div class="about-grid">
-                    <article class="about-card">
+                <div class="intro-grid">
+                    <article class="intro-card">
                         <p>
-                            I am an aspiring data analyst currently building my profile through
-                            practical projects, coding practice, and continuous learning. My work
-                            is centered around Python, SQL, data cleaning, and turning raw data into
-                            structured outputs that feel useful and easy to understand.
+                            I am Ayaan Khan, an emerging analyst-minded developer who enjoys working with structured data,
+                            turning messy information into readable outputs, and building projects that feel useful from both
+                            a technical and presentation perspective.
                         </p>
                         <p>
-                            I enjoy learning in public, improving through hands-on experimentation,
-                            and creating portfolio pieces that prove both technical effort and
-                            professional intent. Right now, I am focused on becoming a stronger,
-                            more hireable candidate with every project I ship.
+                            My work so far shows a clear pattern: I like data-heavy problems, interactive tools, dashboards,
+                            visual storytelling, and projects where logic and user experience need to work together. That
+                            makes me especially well suited for early-career roles at the intersection of data, reporting,
+                            product support, and analysis.
                         </p>
                     </article>
 
-                    <aside class="focus-card">
-                        <h3>What I bring</h3>
-                        <ul>
-                            <li>Hands-on Python project building and data logic practice</li>
-                            <li>Strong interest in SQL, analysis workflows, and clean datasets</li>
-                            <li>A learner mindset with consistent improvement through projects</li>
-                            <li>Professional presentation built for resumes and hiring visibility</li>
+                    <article class="intro-card emphasis">
+                        <p class="mini-label">Current Career Direction</p>
+                        <ul class="role-list">
+                            <li>Data Analyst Intern</li>
+                            <li>Junior Data Analyst</li>
+                            <li>Data Operations Intern</li>
+                            <li>Analyst roles with product or reporting exposure</li>
                         </ul>
-                    </aside>
+                    </article>
                 </div>
             </section>
 
-            <section class="section skills" id="skills">
+            <section class="section proof reveal" id="strengths">
                 <div class="section-heading">
-                    <p class="section-tag">Core Skills</p>
-                    <h2>Tools and strengths that support analyst-level execution.</h2>
+                    <p class="section-tag">Strengths</p>
+                    <h2>The strongest signals I want a recruiter to notice in the first minute.</h2>
                 </div>
 
-                <div class="skill-grid">
-                    <article class="skill-card">
-                        <i class="ri-code-box-line"></i>
-                        <h3>Python</h3>
-                        <p>Logic, conditionals, functions, automation scripts, and structured problem-solving.</p>
+                <div class="strength-grid">
+                    <article class="strength-card">
+                        <i class="ri-line-chart-line"></i>
+                        <h3>Data interpretation</h3>
+                        <p>Comfortable with the thinking behind cleaning, exploring, and presenting structured datasets.</p>
                     </article>
-                    <article class="skill-card">
-                        <i class="ri-bar-chart-grouped-line"></i>
-                        <h3>Pandas and NumPy</h3>
-                        <p>Cleaning, transforming, aggregating, filtering, and handling missing values effectively.</p>
+                    <article class="strength-card">
+                        <i class="ri-dashboard-line"></i>
+                        <h3>Interface thinking</h3>
+                        <p>Projects are not only functional. I care about clarity, usability, and how insights are experienced.</p>
                     </article>
-                    <article class="skill-card">
-                        <i class="ri-database-2-line"></i>
-                        <h3>SQL</h3>
-                        <p>SELECT statements, WHERE clauses, joins, grouping, and analytical querying.</p>
+                    <article class="strength-card">
+                        <i class="ri-code-s-slash-line"></i>
+                        <h3>Builder mentality</h3>
+                        <p>I learn by shipping, which means my profile shows proof of action rather than only coursework claims.</p>
                     </article>
-                    <article class="skill-card">
+                    <article class="strength-card">
                         <i class="ri-search-eye-line"></i>
-                        <h3>Data Validation</h3>
-                        <p>Checking consistency, applying business rules, and improving dataset reliability.</p>
-                    </article>
-                    <article class="skill-card">
-                        <i class="ri-slideshow-3-line"></i>
-                        <h3>Reporting Mindset</h3>
-                        <p>Turning technical work into clean summaries that feel useful to decision-makers.</p>
-                    </article>
-                    <article class="skill-card">
-                        <i class="ri-rocket-line"></i>
-                        <h3>Growth Mindset</h3>
-                        <p>Consistent practice, fast learning, and portfolio-building with real career intent.</p>
+                        <h3>Analytical curiosity</h3>
+                        <p>I naturally move toward workflows that ask what the data means, how it can be improved, and what users need next.</p>
                     </article>
                 </div>
             </section>
 
-            <section class="section projects" id="projects">
+            <section class="section projects reveal" id="projects">
                 <div class="section-heading">
-                    <p class="section-tag">Featured Projects</p>
-                    <h2>Four portfolio pieces designed to show technical ability and business thinking.</h2>
+                    <p class="section-tag">Projects</p>
+                    <h2>Main projects that best represent my current direction and capability.</h2>
                 </div>
 
                 <div class="project-grid">
                     <article class="project-card featured">
-                        <div class="project-meta">
-                            <span>Project 01</span>
-                            <span>JavaScript + Full Stack</span>
-                        </div>
-                        <h3>Travel App</h3>
-                        <p>
-                            A travel web application with login flow and a working frontend
-                            experience, created to show practical web development, project structuring,
-                            and deployment skills.
-                        </p>
-                        <ul>
-                            <li>Live deployed project for portfolio visibility</li>
-                            <li>Shows real interface building and user flow thinking</li>
-                            <li>Represents project execution beyond small code snippets</li>
-                        </ul>
-                        <a class="project-link" href="https://travel-app-70hg.onrender.com/frontend/html/login.html" target="_blank" rel="noreferrer">
-                            View Live Project
-                            <i class="ri-arrow-right-line"></i>
-                        </a>
-                    </article>
-
-                    <article class="project-card">
-                        <div class="project-meta">
-                            <span>Project 02</span>
+                        <div class="project-topline">
+                            <span>Flagship Project</span>
                             <span>Flutter + Dart</span>
                         </div>
-                        <h3>Data Canvas V1.0</h3>
+                        <h3>Data Canvas App</h3>
                         <p>
-                            A cross-platform spreadsheet visualization application built with Flutter
-                            to help users upload structured files and transform raw data into interactive,
-                            more understandable outputs.
+                            A Flutter-based application designed to upload, organize, and visualize structured data in
+                            a more interactive way. It reflects my interest in making datasets easier to explore through a polished interface.
                         </p>
                         <ul>
-                            <li>Works across file-driven data use cases</li>
-                            <li>Blends UI thinking with data presentation</li>
-                            <li>Shows range beyond only web-based projects</li>
+                            <li>Shows product thinking, visual organization, and data usability</li>
+                            <li>Demonstrates range beyond basic scripts or notebook-only work</li>
+                            <li>Supports my positioning as a data-focused builder, not only a learner</li>
                         </ul>
                         <a class="project-link" href="https://github.com/Ayaan-khn/Data_Canvas_V1.0" target="_blank" rel="noreferrer">
-                            Explore Repository
-                            <i class="ri-arrow-right-line"></i>
-                        </a>
-                    </article>
-
-                    <article class="project-card">
-                        <div class="project-meta">
-                            <span>Project 03</span>
-                            <span>Python</span>
-                        </div>
-                        <h3>Aura Data Visualization</h3>
-                        <p>
-                            A Python-focused repository dedicated to visual thinking around data,
-                            helping transform raw values into easier-to-read outputs and stronger
-                            analytical presentation.
-                        </p>
-                        <ul>
-                            <li>Shows growing confidence with Python-based data work</li>
-                            <li>Supports your analyst identity more directly</li>
-                            <li>Useful for showcasing data storytelling direction</li>
-                        </ul>
-                        <a class="project-link" href="https://github.com/Ayaan-khn/aura-data-visualization" target="_blank" rel="noreferrer">
                             View Repository
                             <i class="ri-arrow-right-line"></i>
                         </a>
                     </article>
 
-                    <article class="project-card accent">
-                        <div class="project-meta">
-                            <span>Project 04</span>
-                            <span>Learning Repository</span>
+                    <article class="project-card">
+                        <div class="project-topline">
+                            <span>Data Project</span>
+                            <span>Python + Pandas + Visualization</span>
                         </div>
-                        <h3>Brick By Brick</h3>
+                        <h3>Data Visualization Brick</h3>
                         <p>
-                            A central repository where I upload my learning progress, notebooks,
-                            and practice work while building my skills step by step in public.
+                            A Python-based data analysis and visualization project that uses libraries such as Pandas,
+                            NumPy, Seaborn, and Matplotlib to process and present insights from structured datasets.
                         </p>
                         <ul>
-                            <li>Shows consistency and active learning</li>
-                            <li>Reflects discipline, curiosity, and progress</li>
-                            <li>Useful for recruiters who want to see momentum</li>
+                            <li>Closer to the work expected in analyst-style exploration</li>
+                            <li>Highlights data storytelling and chart-driven communication</li>
+                            <li>Shows hands-on experimentation with analysis workflows</li>
+                        </ul>
+                        <a class="project-link" href="https://github.com/Ayaan-khn/aura-data-visualization" target="_blank" rel="noreferrer">
+                            Explore Project
+                            <i class="ri-arrow-right-line"></i>
+                        </a>
+                    </article>
+
+                    <article class="project-card">
+                        <div class="project-topline">
+                            <span>Web Product</span>
+                            <span>JavaScript</span>
+                        </div>
+                        <h3>Travel App</h3>
+                        <p>
+                            A travel web application with an end-to-end user-facing flow. It demonstrates that I can
+                            build structured interfaces, think through interactions, and deliver a project beyond small isolated demos.
+                        </p>
+                        <ul>
+                            <li>Useful proof of frontend and execution capability</li>
+                            <li>Shows I can handle real project structure and live delivery</li>
+                            <li>Adds breadth to my portfolio without diluting the data angle</li>
+                        </ul>
+                        <a class="project-link" href="https://travel-app-70hg.onrender.com/frontend/html/login.html" target="_blank" rel="noreferrer">
+                            Open Live Project
+                            <i class="ri-arrow-right-line"></i>
+                        </a>
+                    </article>
+
+                    <article class="project-card accent">
+                        <div class="project-topline">
+                            <span>Learning Engine</span>
+                            <span>Notebook Repository</span>
+                        </div>
+                        <h3>Brick by Brick</h3>
+                        <p>
+                            My public progress repository where I keep building, practicing, and documenting what I learn.
+                            It is not the headline project, but it proves consistency and serious intent.
+                        </p>
+                        <ul>
+                            <li>Shows visible learning momentum</li>
+                            <li>Helps recruiters see discipline and continuity</li>
+                            <li>Supports the story behind the rest of the portfolio</li>
                         </ul>
                         <a class="project-link" href="https://github.com/Ayaan-khn/BRICK-BY-BRICK" target="_blank" rel="noreferrer">
                             Open Repository
@@ -304,16 +300,40 @@
                 </div>
             </section>
 
-            <section class="section contact" id="contact">
+            <section class="section direction reveal">
+                <div class="section-heading">
+                    <p class="section-tag">What I Offer</p>
+                    <h2>A realistic value proposition for teams hiring early-career talent.</h2>
+                </div>
+
+                <div class="direction-grid">
+                    <article class="direction-card">
+                        <h3>I can contribute where data meets clarity.</h3>
+                        <p>
+                            I am strongest in environments where someone needs clean thinking, consistent effort, and
+                            the willingness to turn raw inputs into outputs that are easier to understand, present, and improve.
+                        </p>
+                    </article>
+                    <article class="direction-card">
+                        <h3>Why recruiters remember this profile.</h3>
+                        <p>
+                            The mix of data projects, app-building range, and a visibly improving public portfolio makes
+                            my profile feel active, serious, and full of potential rather than generic.
+                        </p>
+                    </article>
+                </div>
+            </section>
+
+            <section class="section contact reveal" id="contact">
                 <div class="contact-panel">
                     <div class="section-heading">
                         <p class="section-tag">Contact</p>
-                        <h2>Let us turn this portfolio into the version recruiters remember.</h2>
+                        <h2>Available for internships, entry-level analyst roles, and serious opportunities.</h2>
                     </div>
 
                     <p class="contact-copy">
-                        I am available for internships, entry-level data analyst roles, and project-based opportunities.
-                        Reach out for collaborations, interviews, or a closer look at my work.
+                        If you are hiring someone who learns fast, builds with intent, and cares about how technical work
+                        is presented, I would be glad to connect.
                     </p>
 
                     <div class="contact-grid">
@@ -322,6 +342,14 @@
                             <div>
                                 <span>Email</span>
                                 <strong>mikezone94@gmail.com</strong>
+                            </div>
+                        </a>
+
+                        <a class="contact-card" href="tel:8009662118">
+                            <i class="ri-phone-line"></i>
+                            <div>
+                                <span>Phone</span>
+                                <strong>8009662118</strong>
                             </div>
                         </a>
 
@@ -351,29 +379,29 @@
                             </div>
                         </a>
 
-                        <a class="contact-card" href="tel:8009662118">
-                            <i class="ri-phone-line"></i>
-                            <div>
-                                <span>Phone</span>
-                                <strong>8009662118</strong>
-                            </div>
-                        </a>
-
-                        <a class="contact-card" href="AYAAN-KHAN-RESUME.pdf" target="_blank">
+                        <a class="contact-card" href="AYAAN-KHAN-RESUME.pdf" target="_blank" rel="noreferrer">
                             <i class="ri-file-download-line"></i>
                             <div>
                                 <span>Resume</span>
-                                <strong>Download Ayaan Khan Resume</strong>
+                                <strong>Open Ayaan Khan Resume</strong>
                             </div>
                         </a>
+
+                        <div class="contact-card location-card">
+                            <i class="ri-map-pin-line"></i>
+                            <div>
+                                <span>Location</span>
+                                <strong>Jhansi, Uttar Pradesh, India</strong>
+                            </div>
+                        </div>
                     </div>
                 </div>
             </section>
         </main>
 
         <footer class="footer">
-            <p>Designed for resume impact, recruiter attention, and a stronger first impression.</p>
-            <p>&copy; <span id="year"></span> Ayaan Khan. All rights reserved.</p>
+            <p>Built to create a stronger first impression for recruiter outreach and hiring conversations.</p>
+            <p>&copy; <span id="year"></span> Ayaan Khan</p>
         </footer>
     </div>
 
